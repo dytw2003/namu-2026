@@ -4,9 +4,6 @@ import GraphApi from "../../../apis/GaphApi/GraphApi";
 
 import "./HUmiGraph.css";
 
-import { ToastContainer, toast } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
-
 import { useTheme } from "../../../providers/ThemeProvider/ThemeProvider";
 
 import {
@@ -81,17 +78,6 @@ export default function HUmiGraph() {
   const username = "jbsy24";
 
   const { theme } = useTheme();
-
-  const showNotReady = () => {
-    toast.info("서비스 준비 중입니다.", {
-      position: "bottom-center",
-      autoClose: 2000,
-      hideProgressBar: true,
-      closeOnClick: true,
-      pauseOnHover: false,
-      draggable: false,
-    });
-  };
 
   const [loading, setLoading] = useState(true);
   const [err, setErr] = useState("");
@@ -461,21 +447,6 @@ export default function HUmiGraph() {
         </div>
       </div>
 
-      <div className={`graph-dwn-btn-main ${theme}`}>
-        <div className="graph-den-btn" onClick={showNotReady}>
-          다운로드 (CSV File)
-        </div>
-
-        {/* toast */}
-        <ToastContainer
-          position="top-center"
-          autoClose={2000}
-          hideProgressBar
-          className="toast-center-container"
-          toastClassName="toast-center"
-          bodyClassName="toast-center-body"
-        />
-      </div>
     </div>
   );
 }

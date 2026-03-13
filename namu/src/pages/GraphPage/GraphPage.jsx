@@ -1,7 +1,7 @@
 import React from 'react'
 import { useState } from "react"
 
-import { toast } from "react-toastify";
+import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
 import "./GraphPage.css"
@@ -23,6 +23,10 @@ function GraphPage() {
     ec: false,
     ph: true,
   });
+
+  const downloadCsv = () => {
+    window.location.href = "http://www.adas.today/sf/backend/php_jwt_auth/namu/download_s1.php";
+  };
 
   const toggle = (key) => {
     setSelected((prev) => {
@@ -67,8 +71,22 @@ function GraphPage() {
         {selected.ph && <PhGraph />}
         {selected.ec && <EcGraph />}
         {selected.hum && <HumiGraph />}
-
       </div>
+
+      <div className={`graph-dwn-btn-main ${theme}`}>
+        <div className="graph-den-btn" onClick={downloadCsv}>
+          다운로드 (CSV File)
+        </div>
+      </div>
+
+      <ToastContainer
+        position="top-center"
+        autoClose={2000}
+        hideProgressBar
+        className="toast-center-container"
+        toastClassName="toast-center"
+        bodyClassName="toast-center-body"
+      />
     </div>
   )
 }
