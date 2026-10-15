@@ -1,4 +1,5 @@
 import React from 'react'
+import './AuthLayout.css';
   import { Outlet } from "react-router-dom";
 
   import FooterComoponent from '../../Components/footerComponent/FooterComponent';

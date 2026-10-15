@@ -17,8 +17,7 @@ import { loginApi } from "./Auth";
 
 import "./Login.css";
 
-import logodark from "../../assets/logodark.svg";
-import logolight from "../../assets/logolight.svg";
+import cellbioLogo from "../../assets/cellbio_logo.png";
 
 import circletickeddark from "../../assets/circletickeddark.svg";
 import circletickedlight from "../../assets/circletickedlight.svg";
@@ -179,11 +178,7 @@ function Login() {
         }`}
     >
       <div className="logoAndName">
-        {theme === "dark" ? (
-          <img src={logodark} alt="Dark Mode Logo" className="logo" />
-        ) : (
-          <img src={logolight} alt="Light Mode Logo" className="logo" />
-        )}
+        <img src={cellbioLogo} alt="CellBio 주식회사 셀바이오" className="logo" />
       </div>
       <div className="wrapper">
         <form

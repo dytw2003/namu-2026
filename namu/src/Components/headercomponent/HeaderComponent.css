@@ -28,7 +28,8 @@
 
 .header-brand {
   display: flex;
-  align-items: baseline;
+  align-items: center;
+  flex-shrink: 0;
   gap: 1rem;
 }
 
@@ -37,14 +38,24 @@
   align-items: center;
   justify-content: center;
   height: auto;
-  width: 5.5rem;
+  width: auto;
 }
 
 .header-logo img {
-  height: 1.6rem;
-  width: 7rem;
+  height: auto;
+  width: 14rem;
   display: block;
 }
+
+.header.light .header-logo {
+  background-color: #005bac;
+  mask: url("../../assets/cellbio_logo.png") center / contain no-repeat;
+}
+
+.header.light .header-logo img {
+  opacity: 0;
+}
+
 
 .header-farmName {
   font-family: "Pretendard", sans-serif;
@@ -400,9 +411,14 @@
   }
 
   .header-logo img {
-    width: 4.8125rem;
-    height: 1.375rem;
-    display: block;
+    width: 11rem;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .header-logo-outer {
+    max-width: 100%;
+    padding-block: 0.75rem;
   }
 
 
@@ -421,7 +437,7 @@
 
   .header-brand {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     gap: 0.1rem;
   }
 

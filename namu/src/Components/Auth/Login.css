@@ -138,6 +138,28 @@ input::placeholder {
   object-fit: contain;
 }
 
+.loginContainer .logoAndName {
+  width: min(16.25rem, calc(100% - 2.5rem));
+  height: auto;
+  flex-shrink: 0;
+}
+
+.loginContainer .logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.loginContainer.light-mode .logoAndName {
+  background-color: #005bac;
+  mask: url("../../assets/cellbio_logo.png") center / contain no-repeat;
+}
+
+.loginContainer.light-mode .logo {
+  opacity: 0;
+}
+
+
 .login-form {
   display: flex;
   flex-direction: column;

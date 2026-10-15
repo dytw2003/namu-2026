@@ -1,10 +1,8 @@
 import React from "react";
-import { useState, useEffect} from "react";
 
 import { FiSun, FiMoon, FiLogOut } from "react-icons/fi";
 
-import logoIconDark from "../../assets/adas-logo-dark.svg";
-import logoIconLight from "../../assets/logo-light.svg";
+import cellbioLogo from "../../assets/cellbio_logo.png";
 
 import { NavLink, useNavigate } from "react-router-dom";
 import "./HeaderComponent.css";
@@ -20,11 +18,6 @@ function HeaderComoponent() {
   const { theme, toggleTheme } = useTheme();
 
 
-  const [farmName, setFarmName] = useState("아다스(주)");
-  
-useEffect(() => {
-  setFarmName(localStorage.getItem("aggr_name_kr") ||"아다스(주)");
-}, []);
 
 
   // ===========logout========
@@ -46,10 +39,9 @@ useEffect(() => {
       <div className="header-brand">
         <div className="header-logo-outer">
           <div className="header-logo">
-            <img src={theme === "dark" ? logoIconDark : logoIconLight} alt="logo" />
+            <img src={cellbioLogo} alt="CellBio 주식회사 셀바이오" />
           </div>
         </div>
-        <div className="header-farmName">{farmName}</div>
       </div>
 
       {/* Center */}
