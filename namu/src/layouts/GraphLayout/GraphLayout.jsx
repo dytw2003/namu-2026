@@ -1,6 +1,5 @@
 import React from "react";
 import HeaderComoponent from "../../Components/headercomponent/HeaderComoponent";
-import FooterComoponent from "../../Components/footerComponent/FooterComponent";
 
 import "./GraphLayout.css"
 import { Outlet } from "react-router-dom";
@@ -14,7 +13,6 @@ function GraphLayout() {
         <Outlet />
       </div>
 
-      <FooterComoponent />
     </div>
   );
 }

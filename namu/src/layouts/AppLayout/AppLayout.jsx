@@ -3,7 +3,6 @@ import { Outlet } from "react-router-dom";
 
 import "./AppLayout.css";
 
-import FooterComoponent from "../../Components/footerComponent/FooterComponent";
 import HeaderComoponent from "../../Components/headercomponent/HeaderComoponent";
 import OuterSensorData from "../../Components/outeerSensorData/OuterSensorData";
 
@@ -24,7 +23,6 @@ function AppLayout() {
         <Outlet />
       </main>
 
-      <FooterComoponent />
     </div>
   );
 }

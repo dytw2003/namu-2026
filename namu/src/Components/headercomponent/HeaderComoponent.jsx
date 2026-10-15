@@ -25,8 +25,8 @@ function HeaderComoponent() {
   const { setUser } = useContext(UserContext);
 
   const handleLogout = () => {
-    localStorage.removeItem("access_token");
-    localStorage.removeItem("refresh_token");
+    localStorage.removeItem("agr_access_token");
+    localStorage.removeItem("agr_refresh_token");
     setUser(null);
 
     navigate("/", { replace: true });
